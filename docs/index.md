@@ -12,3 +12,5 @@
 4. GitHub Pages публикует артефакт сборки.
 
 Адрес будущего сайта: `https://SweetCanella.github.io/devops-docs/`.
+
+См. [отсутствующую страницу](missing-page.md).
